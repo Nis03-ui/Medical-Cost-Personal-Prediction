@@ -29,5 +29,23 @@ The project demonstrates Linear Regression and its regularized versions: **Ridge
 
 ## Visualizations
 1. **Actual vs Predicted**  
-   - Show
+   - Shows how close predictions are to actual charges  
+2. **Residual Plot**  
+   - Shows distribution of prediction errors (should look random)  
+3. **Coefficient Comparison**  
+   - Shows feature importance and impact of Ridge/Lasso regularization  
+
+## Tools Used
+- Python, Pandas, NumPy  
+- scikit-learn (LinearRegression, Ridge, Lasso)  
+- Matplotlib, Seaborn
+
+---
+
+### How to Run
+1. Clone the repo
+2. Install dependencies: `pip install -r requirements.txt`
+3. Run `MedicalCostRegression.ipynb` to train models and visualize results
+
+---
 
